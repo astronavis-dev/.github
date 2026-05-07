@@ -15,7 +15,7 @@ The ecosystem focuses on:
 
 - Rust
 - Axum
-- SQLite/PostgreSQL
+- SQLite/MySQL
 - Ratatui
 - egui
 
